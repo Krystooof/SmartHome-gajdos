@@ -1,0 +1,243 @@
+:root {
+    --Navy850: hsl(217, 28%, 15%);
+    --Navy800: #1e2a38;
+    --Teal200: hsl(176, 68%, 64%);
+    --Cyan500: hsl(198, 60%, 50%);
+    --Grey200: #aaaaaa;
+    --Mint500: #00c896;
+    --Mint600: #00a87e;
+}
+body {
+    background-color: var(--Navy850);
+    margin: 0;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 64px;
+    height: 80px;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 24px;
+}
+.navbar ul{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    font-size: 20px;
+    padding-top: 0px;
+}
+.navbar a{
+    text-decoration: none;
+    color: var(--Cyan500);
+    font-weight: bold;
+}
+.navbar a:hover{
+    color: var(--Mint500);
+}
+
+.sekce-hero {
+    background-image: url('../images/chytra-domacnost-dum.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding-top: 164px;
+    padding-bottom: 164px;
+    padding-left: 128px;
+    padding-right: 128px;
+    position: relative;
+}
+
+.sekce-hero h1{
+    font-size: 56px;
+    color: white;
+    margin-bottom: 16px;
+}
+.hero-obsah{
+    font-size: 19px;
+    color: white;
+    margin-bottom: 32px;
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+}
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+.popis{
+    font-size: 19px;
+    color: white;
+    margin-bottom: 64px;
+    margin-top: 64px;
+}
+.popis-kontakt{
+    display: flex;
+    flex-direction: column;
+}
+.btn-hlavni {
+    background-color: var(--Mint500);
+    color: white;
+    padding: 16px 32px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.btn-hlavni:hover {
+    background-color: var(--Mint600);
+}
+.popis-sekce {
+    font-size: 18px;
+    margin-bottom: 48px;
+    color: gray;
+    text-align: center;
+}
+.sekce-sluzby h2{
+    text-align: center;
+    font-size: 42px;
+    color: var(--Cyan500);
+    margin-bottom: 12px;
+}
+.sluzby-grid {
+    display: grid;
+    gap: 32px;
+}
+
+.sluzba-karta {
+    background-color: var(--Navy800);
+    border-radius: 12px;
+    padding: 32px;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 24px auto;
+}
+.sluzba-karta i {
+    font-size: 32px;
+    color: var(--Teal200);
+    margin-bottom: 16px;
+}
+
+.sluzba-karta img {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 16px;
+}
+
+.sluzba-karta h3 {
+    font-size: 20px;
+    color: white;
+    margin-bottom: 12px;
+}
+
+.sluzba-karta p {
+    font-size: 15px;
+    color: var(--Grey200);
+    line-height: 1.6;
+}
+.sekce-cenik{
+    padding: 80px 64px;
+    text-align: center;
+}
+.sekce-cenik h2{
+    font-size: 42px;
+    margin-bottom: 12px;
+    color: var(--Cyan500);
+}
+.cenik-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-top: 48px;
+}
+
+.cenik-karta {
+    background-color: var(--Navy800);
+    border-radius: 12px;
+    padding: 80px 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cenik-karta h3 {
+    font-size: 24px;
+    color: white;
+    margin-bottom: 12px;
+}
+
+.cena {
+    font-size: 28px;
+    color: var(--Teal200);
+    font-weight: bold;
+    margin-bottom: 24px;
+}
+
+.cenik-seznam {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 32px;
+    color: var(--Grey200);
+    font-size: 15px;
+    line-height: 2;
+    text-align: left;
+}
+
+.btn {
+    background-color: transparent;
+    border: 2px solid;
+    color: var(--Teal200);
+    padding: 12px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+.btn:hover {
+    background-color: var(--Mint500);
+    color: white;
+}
+
+.sekce-kontakt{
+    padding: 80px 64px;
+    text-align: center;
+    margin-bottom: 48px;
+}
+.sekce-kontakt h2 {
+    font-size: 42px;
+    margin-bottom: 12px;
+    color: var(--Cyan500);
+}
+
+.kontakt-info {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 16px;
+    text-align: left;
+}
+
+.kontakt-info p {
+    font-size: 16px;
+    color: var(--Grey200);
+    margin: 0;
+}
+
+.kontakt-info strong {
+    color: white;
+}
+.main-footer{
+    background-color: #111a24;
+    color: white;
+    padding: 16px;
+    text-align: center;
+}
+.logo img {
+    height: 60px;
+    width: auto;
+}
